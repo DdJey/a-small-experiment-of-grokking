@@ -1,5 +1,3 @@
-# a-little-experiment
-
 # Grokking in Modular Arithmetic
 
 A small-scale empirical study reproducing the *grokking* phenomenon (delayed generalization after overfitting) in a single-layer Transformer trained on modular addition $(a + b) \bmod 97$.
@@ -21,6 +19,7 @@ With strong weight decay ($\lambda = 1.0$) and 30% training data, the model rapi
 ```bash
 pip install torch numpy matplotlib
 python grokking_probe.py
+```
 
-with the help of ai to establish the experiment.
-easy to run on your own pc.
+with the help of ai to set up the experiment.
+easy to run on your own pc or consumer GPU.
